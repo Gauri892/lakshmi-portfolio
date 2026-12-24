@@ -1,8 +1,20 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import {
-  ArrowDownRight, ArrowUpRight, Code2, Layers3, Workflow, Database,
-  Github, Linkedin, Mail, Menu, X, CheckCircle2, Sparkles, BrainCircuit,
-  Cloud, Bot
+  ArrowDownRight,
+  ArrowUpRight,
+  Code2,
+  Layers3,
+  Workflow,
+  Database,
+  Mail,
+  Menu,
+  X,
+  CheckCircle2,
+  Sparkles,
+  BrainCircuit,
+  Cloud,
+  Bot,
+  BriefcaseBusiness
 } from 'lucide-react';
 
 const currentProjects = [
